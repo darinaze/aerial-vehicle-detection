@@ -1,0 +1,13 @@
+data/
+.venv/
+runs/
+models/
+results/
+yolo11n.pt
+yolov8x-worldv2.pt
+weights/clip/
+__pycache__/
+*.pyc.DS_Store
+.idea/
+.DS_Store
+demo/eval_demo.mp4
